@@ -36,7 +36,7 @@ The Smart Fridge Food Recommender is a mobile application that uses computer vis
 * Preprocess data for model training
 * Train the computer vision model
 * Validate and test the model for accuracy
-## Week 5: Back-End Development
+## Week 4-5: Back-End Development
 
 * Set up the server environment (e.g., AWS, Heroku)
 * Develop database schema for storing user and food data
