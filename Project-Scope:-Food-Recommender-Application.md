@@ -25,42 +25,42 @@ The Smart Fridge Food Recommender is a mobile application that uses computer vis
 
 # Project Plan: 
 
-# Week 1: Project Initiation and Planning
+## Week 1: Project Initiation and Planning
 
 * Define detailed requirements and scope
 * Select technology stack and tools
 * Prepare a detailed project schedule
-# Week 2-3: Data Collection and Model Training
+## Week 2-3: Data Collection and Model Training
 
 * Collect and annotate image dataset
 * Preprocess data for model training
 * Train the computer vision model
 * Validate and test the model for accuracy
-# Week 5: Back-End Development
+## Week 5: Back-End Development
 
 * Set up the server environment (e.g., AWS, Heroku)
 * Develop database schema for storing user and food data
 * Implement API endpoints for handling image uploads and fetching nutritional information
 * Integrate with a nutritional database API
-# Week 6: Front-End Development
+## Week 6: Front-End Development
 
 * Design UI/UX wireframes and prototypes
 * Develop the mobile application interface (React Native)
 * Implement camera functionality for taking photos
 * Display identified foods and nutritional information
 * Implement user authentication (registration and login)
-# Week 7: Recommendation Engine Development
+## Week 7: Recommendation Engine Development
 
 * Develop algorithms for meal recommendations based on user goals
 * Implement logic to suggest recipes or meal plans
 * Integrate recommendation engine with the front-end and back-end
-# Week 8: Testing, Validation, and Deployment
+## Week 8: Testing, Validation, and Deployment
 
 * Conduct unit testing, integration testing, and user acceptance testing
 * Gather feedback from test users and make necessary adjustments
 * Deploy the application to production environment
 * Monitor performance and fix any post-deployment issues
-# Post-Deployment: Maintenance and Updates
+## Post-Deployment: Maintenance and Updates
 
 * Monitor application performance and user feedback
 * Release updates and new features based on user needs and feedback
